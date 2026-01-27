@@ -1,0 +1,30 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+[v-cloak] {
+  display: none;
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.qr-container canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+.result-card {
+  break-inside: avoid;
+}
