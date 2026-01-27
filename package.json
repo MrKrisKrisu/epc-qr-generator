@@ -17,6 +17,7 @@
     "@vitejs/plugin-vue": "^5.0.4",
     "@mdi/font": "^7.4.47",
     "vite": "^5.1.6",
+    "vite-plugin-pwa": "^0.19.2",
     "sass": "^1.71.1"
   }
 }
